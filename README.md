@@ -126,7 +126,7 @@ The application will open in your web browser.
 
 The Customer Churn Prediction application is deployed using Streamlit Community Cloud.
 
- **Live Demo:** [Open Customer Churn Prediction Application](https://YOUR-COMPLETE-STREAMLIT-URL.streamlit.app/)
+**Live Demo:** [Open Customer Churn Prediction Application](https://ann-customer-churn-predictiongit-perndnzeesykjtmgbvtzqh.streamlit.app)
 
 ## ✨ Application Features
 
