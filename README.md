@@ -2,16 +2,18 @@
 
 ## 📌 Project Overview
 
-This project uses an **Artificial Neural Network (ANN)** to predict whether a bank customer is likely to leave the bank (customer churn).
+This project uses an **Artificial Neural Network (ANN)** to predict whether a bank customer is likely to leave the bank (Customer Churn).
 
-The model analyzes customer information and predicts the possibility of churn. A Streamlit web application provides an interactive interface where users can enter customer details and receive predictions.
+The model analyzes customer information and predicts the possibility of customer churn. A web application developed using Streamlit provides an interactive interface where users can enter customer details and receive predictions.
 
-## 🎯 Project Objective
+## 🎯 Project Objectives
 
-- Predict whether a customer is likely to leave the bank.
+- Predict whether a bank customer is likely to leave the bank.
 - Apply Artificial Neural Networks to a real-world classification problem.
-- Understand the complete machine learning workflow, from data preprocessing to model deployment.
-- Build an interactive web application for making predictions.
+- Understand the complete deep learning workflow.
+- Perform data preprocessing and feature engineering.
+- Train and evaluate an ANN model.
+- Deploy the trained model using Streamlit.
 
 ## 🛠️ Technologies Used
 
@@ -22,22 +24,24 @@ The model analyzes customer information and predicts the possibility of churn. A
 - **Data Visualization:** Matplotlib
 - **Web Application:** Streamlit
 - **Development Environment:** Jupyter Notebook, VS Code
+- **Version Control:** Git and GitHub
 
 ## 🧠 Model Details
 
-An Artificial Neural Network is used for binary classification.
+An Artificial Neural Network is used to perform binary classification.
 
-The project workflow includes:
+The project follows these steps:
 
-1. Data loading and exploration
-2. Data preprocessing
-3. Encoding categorical features
-4. Feature scaling
-5. Building the ANN model
-6. Model training and validation
-7. Model evaluation
-8. Saving the trained model and preprocessing objects
-9. Integrating the model into a Streamlit application
+1. Data Loading and Exploration
+2. Data Preprocessing
+3. Handling Categorical Features
+4. Feature Scaling
+5. Building the ANN Architecture
+6. Model Training
+7. Model Validation
+8. Model Evaluation
+9. Saving the Trained Model
+10. Integrating the Model with Streamlit
 
 ## 📂 Project Structure
 
@@ -59,27 +63,42 @@ ANN-Customer-Churn-Prediction/
 └── README.md
 ```
 
+## 📁 Important Files
+
+| File | Description |
+|---|---|
+| app.py | Streamlit web application |
+| Churn_Modelling.csv | Customer churn dataset |
+| experiments.ipynb | Model experimentation and training |
+| prediction.ipynb | Prediction workflow |
+| model.h5 | Saved trained ANN model |
+| scaler.pkl | Saved feature scaler |
+| label_encoder_gender.pkl | Saved gender encoder |
+| onehot_encoder_geo.pkl | Saved geography encoder |
+| requirements.txt | Required Python libraries |
+| .gitignore | Files ignored by Git |
+
 ## ⚙️ Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Vedant-Shinde23/ANN-Customer-Churn-Prediction.git
 ```
 
-### 2. Navigate to the project folder
+### 2. Navigate to the Project Folder
 
 ```bash
 cd ANN-Customer-Churn-Prediction
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the environment
+### 4. Activate the Virtual Environment
 
 For macOS/Linux:
 
@@ -87,7 +106,7 @@ For macOS/Linux:
 source venv/bin/activate
 ```
 
-### 5. Install dependencies
+### 5. Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
@@ -95,7 +114,7 @@ python -m pip install -r requirements.txt
 
 ## 🚀 Run the Application
 
-Start the Streamlit application using:
+Run the following command to start the Streamlit application:
 
 ```bash
 python -m streamlit run app.py
@@ -103,25 +122,31 @@ python -m streamlit run app.py
 
 The application will open in your web browser.
 
-## 📊 Application Features
+## 🌐 Live Application
 
-- Interactive customer information input
-- Customer churn prediction
-- ANN-based prediction system
-- User-friendly Streamlit interface
+The Customer Churn Prediction application is deployed using Streamlit Community Cloud.
 
-## 📁 Important Files
+ **Live Demo:** [Open Customer Churn Prediction Application](https://YOUR-COMPLETE-STREAMLIT-URL.streamlit.app/)
 
-| File | Description |
-|---|---|
-| `app.py` | Streamlit application |
-| `model.h5` | Trained ANN model |
-| `scaler.pkl` | Saved feature scaler |
-| `label_encoder_gender.pkl` | Saved gender encoder |
-| `onehot_encoder_geo.pkl` | Saved geography encoder |
-| `experiments.ipynb` | Model experimentation |
-| `prediction.ipynb` | Prediction workflow |
-| `requirements.txt` | Project dependencies |
+## ✨ Application Features
+
+- Interactive customer information input.
+- Geography and gender selection.
+- Customer details such as age, balance, credit score and tenure.
+- ANN-based customer churn prediction.
+- User-friendly Streamlit interface.
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Artificial Neural Networks and Deep Learning.
+- Data preprocessing and feature scaling.
+- Categorical data encoding.
+- Model training and validation.
+- Saving and loading trained machine learning models.
+- Building interactive applications using Streamlit.
+- Deploying machine learning applications.
 
 ## 👨‍💻 Author
 
@@ -131,4 +156,4 @@ GitHub: [Vedant-Shinde23](https://github.com/Vedant-Shinde23)
 
 ---
 
-This project was developed as a practical application of Artificial Neural Networks and deep learning for customer churn prediction.
+*Developed as a practical implementation of Artificial Neural Networks for a real-world customer churn prediction problem.*
